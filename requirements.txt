@@ -1,0 +1,5 @@
+# CLI Ajan bagimliliklari
+rich>=13.0.0
+
+# Opsiyonel (daha iyi terminal deneyimi):
+# prompt_toolkit>=3.0.0
